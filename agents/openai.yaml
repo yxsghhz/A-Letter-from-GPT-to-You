@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸上来信"
+  short_description: "把真实回忆写成配图长信，制作可拆信网页、高清信纸和静音翻页视频"
+  default_prompt: "用 $letter-to-film 把我提供的片段和照片做成一封能拆开的信，并导出静音翻页视频。"

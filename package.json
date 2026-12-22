@@ -1,0 +1,11 @@
+{
+  "name": "letter-to-film",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A local illustrated letter and silent page-turn film renderer",
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "@fontsource/ma-shan-zheng": "5.3.2",
+    "@fontsource/lxgw-wenkai-tc": "5.3.2"
+  }
+}
